@@ -14,3 +14,6 @@ pool.on('error', (err) => {
 });
 
 module.exports = { pool };
+
+fly secrets list
+fly logs
