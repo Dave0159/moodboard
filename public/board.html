@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Board — Moodboard</title>
+  <meta name="description" content="Lihat atau ikut mengedit board desain lewat tautan share.">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="/">Mood<span>board</span></a>
+  </header>
+
+  <main class="board-page">
+    <div id="loading" class="status">Memuat board…</div>
+
+    <div id="not-found" class="board-message" hidden>
+      <h1>Board tidak ditemukan</h1>
+      <p>Tautan ini salah atau board sudah dihapus.</p>
+      <a class="btn btn-primary" href="/">Kembali ke halaman awal</a>
+    </div>
+
+    <section id="board" hidden>
+      <div class="board-head">
+        <h1 id="board-title">Board Tanpa Judul</h1>
+        <span id="board-mode" class="badge">Mode lihat</span>
+        <a id="download-zip" class="btn btn-ghost" href="#" hidden>Unduh ZIP</a>
+      </div>
+      <p id="board-hint" class="hint"></p>
+
+      <div id="canvas" class="canvas" aria-label="Isi board"></div>
+
+      <section id="editor" class="editor" hidden>
+        <p id="editor-status" class="status" role="status" aria-live="polite"></p>
+
+        <form id="image-form" class="panel">
+          <h2>Tambah gambar</h2>
+          <label class="field">
+            <span>File gambar (PNG, JPG, WebP, GIF, AVIF — maks 5 MB)</span>
+            <input name="image_file" type="file" accept="image/png,image/jpeg,image/webp,image/gif,image/avif">
+          </label>
+          <label class="field">
+            <span>Atau tempel URL gambar</span>
+            <input name="image_url" type="text" placeholder="https://…">
+          </label>
+          <p class="field-note">Palet warna diambil otomatis dari gambar yang diunggah. Bila kamu mengisi file dan URL, file yang dipakai.</p>
+          <div class="field-row">
+            <label class="field">
+              <span>Lebar</span>
+              <input name="width" type="number" min="0" step="1" value="220">
+            </label>
+            <label class="field">
+              <span>Tinggi</span>
+              <input name="height" type="number" min="0" step="1" value="160">
+            </label>
+          </div>
+          <button class="btn btn-primary" type="submit">Tambah ke board</button>
+        </form>
+
+        <form id="font-form" class="panel">
+          <h2>Tambah font</h2>
+          <label class="field">
+            <span>Nama font</span>
+            <input name="font_name" type="text" required placeholder="Inter, Playfair Display">
+          </label>
+          <label class="field">
+            <span>Contoh teks (boleh kosong)</span>
+            <input name="sample_text" type="text" placeholder="Judul yang pakai font ini">
+          </label>
+          <button class="btn btn-primary" type="submit">Tambah ke board</button>
+        </form>
+
+        <div class="panel">
+          <h2>Hapus board</h2>
+          <p class="field-note">Semua item dan file gambar ikut terhapus. Tautan ini tidak bisa dipakai lagi.</p>
+          <button id="delete-board" class="btn btn-danger" type="button">Hapus board</button>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Dibuat untuk desainer, tim kreatif kecil, dan mahasiswa DKV.</p>
+  </footer>
+
+  <script src="/js/board.js"></script>
+</body>
+</html>

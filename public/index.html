@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moodboard — kumpulkan referensi desainmu</title>
+  <meta name="description" content="Kumpulkan gambar, palet warna dan font dalam satu kanvas. Bagikan lewat tautan, tanpa login.">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="/">Mood<span>board</span></a>
+  </header>
+
+  <main class="hero">
+    <h1>Kumpulkan referensi desainmu<br>dalam satu kanvas, tanpa ribet</h1>
+    <p class="lead">
+      Unggah gambar, dapatkan palet warna otomatis, simpan kombinasi font,
+      lalu bagikan board lewat satu tautan.
+    </p>
+
+    <div class="actions">
+      <button id="start" class="btn btn-primary" type="button">Mulai Tanpa Login</button>
+    </div>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+
+    <div id="result" class="result" hidden>
+      <p class="result-label">Board kamu siap. Simpan tautan ini:</p>
+      <div class="share-row">
+        <input id="share-url" class="share-url" type="text" readonly>
+        <button id="copy" class="btn btn-ghost" type="button">Salin</button>
+      </div>
+      <p class="hint">Tautan ini memberi akses ke board. Siapa pun yang punya tautan bisa membukanya.</p>
+    </div>
+  </main>
+
+  <section class="features" aria-label="Cara kerja">
+    <article>
+      <h2>1. Unggah gambar</h2>
+      <p>Taruh gambar JPG atau PNG di kanvas. Atur posisi dan ukurannya.</p>
+    </article>
+    <article>
+      <h2>2. Warna otomatis</h2>
+      <p>Sistem mengambil palet warna dari gambar. Tidak perlu pilih manual.</p>
+    </article>
+    <article>
+      <h2>3. Simpan font</h2>
+      <p>Catat nama font dan lihat contoh teksnya langsung di board.</p>
+    </article>
+    <article>
+      <h2>4. Bagikan tautan</h2>
+      <p>Kirim tautan ke tim. Mereka bisa melihat atau ikut mengedit, tanpa login.</p>
+    </article>
+  </section>
+
+  <footer class="footer">
+    <p>Dibuat untuk desainer, tim kreatif kecil, dan mahasiswa DKV.</p>
+  </footer>
+
+  <script src="/js/landing.js"></script>
+</body>
+</html>
