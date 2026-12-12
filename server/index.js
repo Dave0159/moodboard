@@ -4,7 +4,7 @@ require('dotenv').config();
 const app = require('./app');
 const { CLEAN_INTERVAL_MS, cleanUploads } = require('./services/uploads');
 
-const port = Number(process.env.PORT) || 3000;
+const port = Number(process.env.PORT) || 8080;
 
 // Pembersihan berkala di dalam server, jadi file yatim tidak menumpuk walaupun
 // perintah manual tidak pernah dijalankan.
