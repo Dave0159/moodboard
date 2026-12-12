@@ -6,7 +6,7 @@ primary_region = "sin"
 
 [env]
   # Port ini harus sama dengan internal_port di bawah.
-  PORT = "8080"
+  PORT = "3000"
   UPLOAD_CLEAN_INTERVAL_MS = "21600000"
 
 # Jalankan migration setiap deploy. Butuh secret DATABASE_URL.
