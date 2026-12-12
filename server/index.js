@@ -44,6 +44,11 @@ function startUploadCleaner() {
   console.log(`Pembersihan file upload jalan tiap ${jeda}.`);
 }
 
+// Pesan jelas di log hosting bila env var wajib belum diisi.
+if (!process.env.DATABASE_URL) {
+  console.warn('DATABASE_URL belum diisi. Semua permintaan ke database akan gagal.');
+}
+
 app.listen(port, '0.0.0.0', () => {
   console.log(`Server jalan di http://localhost:${port}`);
   startUploadCleaner();
